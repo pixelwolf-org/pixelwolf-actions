@@ -19,5 +19,5 @@ outputs:
     description: 'The generated JWT token that can be used for authentication or authorization.'
 
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'action/index.js'
